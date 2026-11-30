@@ -422,7 +422,7 @@ def uninstall(targets: list[Target], source: bytes, receipt: bytes) -> None:
 
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Safely install, check, or uninstall the unchanged Ponytail skill."
+        description="Safely install, check, or uninstall the vendored Ponytail skill."
     )
     parser.add_argument("action", choices=("install", "check", "uninstall"))
     parser.add_argument(

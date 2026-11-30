@@ -1,8 +1,9 @@
 # Lean Agent Skill
 
 Claude Code / Codex が未要求のコード、依存、ファイル、説明文書を増やすのを抑える
-ため、監査済みの [Ponytail](https://github.com/DietrichGebert/ponytail) core skill を
-原文のまま配布するリポジトリです。hook、MCP、Node.js依存は含みません。
+ため、監査済みの [Ponytail](https://github.com/DietrichGebert/ponytail) v4.9.0 core
+skill に、測定済みの局所追加「Hard budget」節だけを加えて配布するリポジトリです
+(詳細は `PROVENANCE.json`)。hook、MCP、Node.js依存は含みません。
 
 ## 署名付きZIPから導入
 
