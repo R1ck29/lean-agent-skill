@@ -72,7 +72,8 @@ SuperpowersのTDDやECCのreviewを省く目的ではなく、必要な品質gat
 小さくする目的です。
 
 選定根拠、`i-have-adhd` を含む候補比較、ベンチマークの制約は
-[調査報告](docs/research-ja.md)にまとめています。固定した原本のrevisionとSHA-256は
+[調査報告](docs/research-ja.md)にまとめています。固定したupstreamのrevisionと配布版のSHA-256、
+ローカルに追加した「Hard budget」節(2026-11-30承認)は
 [`PROVENANCE.json`](PROVENANCE.json)で確認できます。更新はupstream差分を監査し、hashと
 全テストを同じpull requestで更新する場合だけ行います。
 
@@ -82,5 +83,5 @@ SuperpowersのTDDやECCのreviewを省く目的ではなく、必要な品質gat
 python3 -m unittest discover -s tests -v
 ```
 
-Ponytail原本とこの配布コードはMIT Licenseです。upstreamの著作権表示は
+Ponytail(原本と局所追加を含む配布版)とこの配布コードはMIT Licenseです。upstreamの著作権表示は
 [`LICENSE`](LICENSE)に保持しています。

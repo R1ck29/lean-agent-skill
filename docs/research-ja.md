@@ -178,14 +178,15 @@ Ponytailの「trivial one-linerはtest不要」「1 runnable check」は、Super
 #736もある。今回の配布ではplugin、hook、MCP、scriptを含めず、監査済みのcore
 `SKILL.md`だけを固定する。これにより実行可能なsupply-chain surfaceをなくす。
 
-採用する原本:
+採用する原本(upstream identityと配布版SHA-256):
 
 - Upstream: `DietrichGebert/ponytail`
 - Release: `v4.9.0`
 - Commit: `0a4dd63ad4541f4f655c4108a295916f3c1d8fda`
 - Path: `skills/ponytail/SKILL.md`
-- SHA-256: `1316a2f3f95741d2300b116fe0c2d81ce4a9568656ed0a62643f54aaf09957f2`
+- SHA-256: `8690dbe31eb6438e7022c676ecae5e44074af6558582bddae5f7a057de8dc39f`
 - License: MIT, Copyright (c) 2026 DietrichGebert
+- 配布版の差分: upstream v4.9.0本文に「Hard budget」節だけを局所追加している(COD-11 item 5a のheld-out評価、mean pass 0.874 → 0.924、2026-11-30承認)。新しいupstream releaseではない。SHA-256は上記の配布版のもの
 
 配布repositoryのCIは、vendored bytesと固定SHA-256、frontmatter、license表示、client別
 配置、不要entryの不存在を検証する。更新時は別pull requestでupstream diffを読み、

@@ -4,8 +4,9 @@
   "release": "v4.9.0",
   "commit": "0a4dd63ad4541f4f655c4108a295916f3c1d8fda",
   "path": "skills/ponytail/SKILL.md",
-  "sha256": "1316a2f3f95741d2300b116fe0c2d81ce4a9568656ed0a62643f54aaf09957f2",
+  "sha256": "8690dbe31eb6438e7022c676ecae5e44074af6558582bddae5f7a057de8dc39f",
   "license": "MIT",
   "copyright": "Copyright (c) 2026 DietrichGebert",
-  "vendoring": "byte-for-byte, no patches"
+  "vendoring": "upstream v4.9.0 text plus one measured local addition (Hard budget section only)",
+  "notes": "Not a new upstream release. Local addition from the COD-11 item 5a held-out eval (mean pass 0.874 -> 0.924); distribution approved 2026-11-30. Future updates must audit upstream diffs and change hash and tests in the same PR."
 }
