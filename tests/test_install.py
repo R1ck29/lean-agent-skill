@@ -17,7 +17,7 @@ import install as installer_module
 ROOT = Path(__file__).resolve().parents[1]
 INSTALLER = ROOT / "install.py"
 SOURCE = ROOT / "skills" / "ponytail" / "SKILL.md"
-EXPECTED_SHA256 = "1316a2f3f95741d2300b116fe0c2d81ce4a9568656ed0a62643f54aaf09957f2"
+EXPECTED_SHA256 = "603a9e72dd4a8056f8df4ffc4704f06318e1e9b5ce9340af7e0be4ea9332e114"
 
 
 class InstallerTests(unittest.TestCase):

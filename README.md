@@ -2,7 +2,9 @@
 
 Claude Code / Codex が未要求のコード、依存、ファイル、説明文書を増やすのを抑える
 ため、監査済みの [Ponytail](https://github.com/DietrichGebert/ponytail) core skill を
-原文のまま配布するリポジトリです。hook、MCP、Node.js依存は含みません。
+配布するリポジトリです。配布版では frontmatter の `description` のみを変更し、
+作業範囲が広がりそうな場合や変更を最小限に抑えたい場合に、エージェントが使用を
+判断できるようにしています。hook、MCP、Node.js依存は含みません。
 
 ## 署名付きZIPから導入
 
@@ -72,7 +74,7 @@ SuperpowersのTDDやECCのreviewを省く目的ではなく、必要な品質gat
 小さくする目的です。
 
 選定根拠、`i-have-adhd` を含む候補比較、ベンチマークの制約は
-[調査報告](docs/research-ja.md)にまとめています。固定した原本のrevisionとSHA-256は
+[調査報告](docs/research-ja.md)にまとめています。原本のrevisionと配布版のSHA-256は
 [`PROVENANCE.json`](PROVENANCE.json)で確認できます。更新はupstream差分を監査し、hashと
 全テストを同じpull requestで更新する場合だけ行います。
 
