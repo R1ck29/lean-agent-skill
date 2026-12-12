@@ -62,6 +62,10 @@ class InstallerTests(unittest.TestCase):
         provenance = json.loads((ROOT / "PROVENANCE.json").read_text())
         self.assertEqual(provenance["sha256"], EXPECTED_SHA256)
         self.assertEqual(
+            provenance["upstream_sha256"],
+            "1316a2f3f95741d2300b116fe0c2d81ce4a9568656ed0a62643f54aaf09957f2",
+        )
+        self.assertEqual(
             provenance["commit"], "0a4dd63ad4541f4f655c4108a295916f3c1d8fda"
         )
         self.assertEqual(provenance["path"], "skills/ponytail/SKILL.md")
