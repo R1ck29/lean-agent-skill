@@ -26,7 +26,7 @@ REQUIRED_PROVENANCE = {
     "release": "v4.9.0",
     "commit": "0a4dd63ad4541f4f655c4108a295916f3c1d8fda",
     "path": "skills/ponytail/SKILL.md",
-    "sha256": "1316a2f3f95741d2300b116fe0c2d81ce4a9568656ed0a62643f54aaf09957f2",
+    "sha256": "603a9e72dd4a8056f8df4ffc4704f06318e1e9b5ce9340af7e0be4ea9332e114",
     "license": "MIT",
 }
 
@@ -422,7 +422,7 @@ def uninstall(targets: list[Target], source: bytes, receipt: bytes) -> None:
 
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Safely install, check, or uninstall the unchanged Ponytail skill."
+        description="Safely install, check, or uninstall the bundled Ponytail skill."
     )
     parser.add_argument("action", choices=("install", "check", "uninstall"))
     parser.add_argument(
