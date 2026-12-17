@@ -17,7 +17,7 @@ import install as installer_module
 ROOT = Path(__file__).resolve().parents[1]
 INSTALLER = ROOT / "install.py"
 SOURCE = ROOT / "skills" / "ponytail" / "SKILL.md"
-EXPECTED_SHA256 = "8690dbe31eb6438e7022c676ecae5e44074af6558582bddae5f7a057de8dc39f"
+EXPECTED_SHA256 = "603a9e72dd4a8056f8df4ffc4704f06318e1e9b5ce9340af7e0be4ea9332e114"
 
 
 class InstallerTests(unittest.TestCase):
@@ -61,6 +61,10 @@ class InstallerTests(unittest.TestCase):
     def test_provenance_matches_vendored_bytes(self) -> None:
         provenance = json.loads((ROOT / "PROVENANCE.json").read_text())
         self.assertEqual(provenance["sha256"], EXPECTED_SHA256)
+        self.assertEqual(
+            provenance["upstream_sha256"],
+            "1316a2f3f95741d2300b116fe0c2d81ce4a9568656ed0a62643f54aaf09957f2",
+        )
         self.assertEqual(
             provenance["commit"], "0a4dd63ad4541f4f655c4108a295916f3c1d8fda"
         )
