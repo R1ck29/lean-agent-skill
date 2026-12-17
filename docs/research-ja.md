@@ -178,15 +178,14 @@ Ponytailの「trivial one-linerはtest不要」「1 runnable check」は、Super
 #736もある。今回の配布ではplugin、hook、MCP、scriptを含めず、監査済みのcore
 `SKILL.md`だけを固定する。これにより実行可能なsupply-chain surfaceをなくす。
 
-採用する原本(upstream identityと配布版SHA-256):
+原本の情報と配布版のハッシュ（比較表の行数とバイト数は原本の値）:
 
 - Upstream: `DietrichGebert/ponytail`
 - Release: `v4.9.0`
 - Commit: `0a4dd63ad4541f4f655c4108a295916f3c1d8fda`
 - Path: `skills/ponytail/SKILL.md`
-- 配布版 SHA-256: `8690dbe31eb6438e7022c676ecae5e44074af6558582bddae5f7a057de8dc39f`
+- 配布版 SHA-256: `603a9e72dd4a8056f8df4ffc4704f06318e1e9b5ce9340af7e0be4ea9332e114`
 - License: MIT, Copyright (c) 2026 DietrichGebert
-- 配布版の差分: upstream v4.9.0本文に「Hard budget」節だけを局所追加している(COD-11 item 5a のheld-out評価、mean pass 0.874 → 0.924、2026-11-30承認)。新しいupstream releaseではない。SHA-256は上記の配布版のもの
 
 配布repositoryのCIは、vendored bytesと固定SHA-256、frontmatter、license表示、client別
 配置、不要entryの不存在を検証する。更新時は別pull requestでupstream diffを読み、
@@ -225,7 +224,8 @@ upstream値を社内効果として流用しない。Claude CodeとCodexを別�
 
 - GitHub star、issue、最新commitは変動するため、選定根拠の中心にしない。
 - upstream benchmarkは提供元測定で、独立再現ではない。
-- 初回v1.0.0ではskill本体を改変せず、PonytailとECC/Superpowersの競合は上位
-  instructionと検証gateで解決した。Hard budget節の追加でもこの方針は変わらない。
+- 配布版では、エージェントが使用を判断できるよう、frontmatter の `description` の
+  起動条件だけを変更した。本文は原文のままで、PonytailとECC/Superpowersの競合は
+  上位instructionと検証gateで解決する。
 - core skill単体導入ではupstream pluginのalways-on hook、mode persistence、statusline、
   `/ponytail-review`等は提供しない。
