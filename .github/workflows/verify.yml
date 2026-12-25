@@ -14,8 +14,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          # ubuntu-latest (26.04) no longer provides Python 3.8 in actions/setup-python
-          - os: ubuntu-22.04
+          # setup-python has no CPython 3.8 build for Ubuntu 26.04 (ubuntu-latest).
+          - os: ubuntu-24.04
             python-version: "3.8"
           - os: ubuntu-latest
             python-version: "3.13"
